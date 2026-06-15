@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# 模型檔案（執行 train_model 後本地產生）
+models/*.pkl
+
+# 匯出與暫存
+exports/
+*.log
+
+# 下載的壓縮檔
+data/bike-sharing.zip
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
